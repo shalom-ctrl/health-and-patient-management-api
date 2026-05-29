@@ -1,0 +1,11 @@
+﻿namespace healthcare_and_patient_management_api.Enums
+{
+    public enum InsuranceProvider
+    {
+        None,
+        AXA,
+        Reliance,
+        Hygeia,
+        Mansard
+    }
+}
